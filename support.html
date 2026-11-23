@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Tagalong</title>
+<meta name="description" content="Getting started, everyday use and troubleshooting for Tagalong on macOS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><span class="dot"></span>Tagalong</a>
+  <nav class="site">
+    <a href="index.html">Overview</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html" aria-current="page">Support</a>
+  </nav>
+</div></header>
+<main class="wrap">
+<h1>Support</h1>
+<p class="lede">Getting started, everyday use, and what to check when something looks off.</p>
+
+<h2>Requirements</h2>
+<p>macOS 14 Sonoma or later, on Apple silicon or Intel.</p>
+
+<h2>Getting started</h2>
+<ol>
+  <li>Open Tagalong. It lives in the menu bar as a small note icon — there is no Dock icon.</li>
+  <li>Switch to any app. A slim tab appears on the left edge of its front window.</li>
+  <li>Click the tab, then press <strong>+</strong> to write your first note for that app.</li>
+</ol>
+<p>Tagalong asks for no permissions, so there is nothing to grant in System Settings.</p>
+
+<h2>Everyday use</h2>
+<table>
+  <tr><th>Action</th><th>How</th></tr>
+  <tr><td>Open this app's notes</td><td>Click the tab on the left edge of the front window</td></tr>
+  <tr><td>See every note</td><td>Click the menu bar icon. Click anywhere outside the notes, press Esc or press ✕ to close it</td></tr>
+  <tr><td>Add a note</td><td>Press + in the panel, or the round + button in the bottom-right of the full-screen view. New notes pick a random paper color</td></tr>
+  <tr><td>Edit a note</td><td>Click it and type. Changes save as you type</td></tr>
+  <tr><td>Search</td><td>Type in the search field at the top of the full-screen view. It matches note text, app names and folders</td></tr>
+  <tr><td>Color, pin, copy or delete</td><td>Hover a note to show its toolbar</td></tr>
+  <tr><td>Folders</td><td>Use the folder tabs in an app's panel, or the folder menu on a note</td></tr>
+  <tr><td>Launch at login, quit</td><td>Right-click the menu bar icon and choose Settings… or Quit Tagalong</td></tr>
+</table>
+
+<h2>Pinned notes</h2>
+<p>Pin a note to keep it with you in every app. Pinned notes show up in the "All" view of any app's panel and sort to the top of the full-screen view.</p>
+
+<h2>Troubleshooting</h2>
+
+<h3>The tab does not appear</h3>
+<p>The tab attaches to the front window of the active app. Click into an app's window, or switch to another app and back. Apps with no open windows have nowhere to put the tab.</p>
+
+<h3>The tab is on the wrong window</h3>
+<p>Tagalong follows whichever window of the app is in front. Click the window you are working in and the tab moves to it.</p>
+
+<h3>The tab disappears while I move a window</h3>
+<p>That is deliberate. The tab and panel fade out while a window is moving and fade back in as soon as it settles, so they never lag behind the window.</p>
+
+<h2>Where your notes are stored</h2>
+<p>Notes are saved on your Mac only, in Tagalong's own app container:</p>
+<pre><code>~/Library/Containers/com.rbchronicles.tagalong/Data/Library/Application Support/Tagalong/notes.json</code></pre>
+<p>Time Machine backs this file up along with the rest of your home folder. Deleting the app does not delete your notes; remove that folder if you want them gone.</p>
+
+<h2>Still stuck</h2>
+<p>Open an issue at <a href="https://github.com/RaghavaNaidu46/Tagalong-App/issues">github.com/RaghavaNaidu46/Tagalong-App/issues</a> and describe what you expected and what happened instead. Your macOS version and the app you were using help a lot.</p>
+</main>
+<footer class="site"><div class="wrap">
+  Tagalong for macOS — made by Raghava Naidu.
+  <a href="https://github.com/RaghavaNaidu46/Tagalong-App/issues">Report an issue</a>
+</div></footer>
+</body>
+</html>
