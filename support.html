@@ -25,25 +25,47 @@
 
 <h2>Getting started</h2>
 <ol>
-  <li>Open Tagalong. It lives in the menu bar as a small note icon — there is no Dock icon.</li>
-  <li>Switch to any app. A slim tab appears on the left edge of its front window.</li>
-  <li>Click the tab, then press <strong>+</strong> to write your first note for that app.</li>
+  <li>Open Tagalong. It lives in the menu bar as a small note icon — there is no Dock icon. A short welcome tour points out the menu bar icon and the corner tab, and what notes can do.</li>
+  <li>Switch to any app. A small quarter-circle tab appears in the bottom-right corner of its front window.</li>
+  <li>Click the tab. The app's notes panel opens just above it. Press <strong>+</strong> to write your first note for that app.</li>
 </ol>
 <p>Tagalong asks for no permissions, so there is nothing to grant in System Settings.</p>
+
+<h2>Opening at login</h2>
+<p>Tagalong does not open at login unless you turn that on. It is off by default. To turn it on, either:</p>
+<ul>
+  <li>tick <strong>Open Tagalong when I log in</strong> on the last card of the welcome tour, or</li>
+  <li>right-click the menu bar icon, choose <strong>Settings…</strong> and turn on <strong>Launch at login</strong>.</li>
+</ul>
+<p>Turn it off the same way in Settings. macOS also lists Tagalong under Login Items in System Settings → General while it is on. To see the tour again, right-click the menu bar icon and choose <strong>Welcome Tour</strong>.</p>
 
 <h2>Everyday use</h2>
 <table>
   <tr><th>Action</th><th>How</th></tr>
-  <tr><td>Open this app's notes</td><td>Click the tab on the left edge of the front window</td></tr>
+  <tr><td>Open this app's notes</td><td>Click the tab in the bottom-right corner of the front window. The panel opens above it</td></tr>
   <tr><td>See every note</td><td>Click the menu bar icon. Click anywhere outside the notes, press Esc or press ✕ to close it</td></tr>
   <tr><td>Add a note</td><td>Press + in the panel, or the round + button in the bottom-right of the full-screen view. New notes pick a random paper color</td></tr>
+<tr><td>Make a note from something</td><td>Drag text, a link or a file onto the tab. It becomes a new note for that app: the text, the link's address or the file's location</td></tr>
+<tr><td>Checklists</td><td>Press the checklist button on a note to turn its lines into tasks, then click a box to tick it off</td></tr>
   <tr><td>Edit a note</td><td>Click it and type. Changes save as you type</td></tr>
   <tr><td>Search</td><td>Type in the search field at the top of the full-screen view. It matches note text, app names and folders</td></tr>
+<tr><td>Sort</td><td>Use the sort menu at the top of the full-screen view: newest or oldest first, or grouped by app or by color</td></tr>
   <tr><td>Color, pin, copy or delete</td><td>Hover a note to show its toolbar</td></tr>
-  <tr><td>Folders</td><td>Use the folder tabs in an app's panel, or the folder menu on a note</td></tr>
-  <tr><td>Launch at login, quit</td><td>Right-click the menu bar icon and choose Settings… or Quit Tagalong</td></tr>
+  <tr><td>Folders</td><td>Use the folder tabs in an app's panel; new notes go into the folder that is open. Right-click a folder to rename or delete it</td></tr>
+<tr><td>Undo</td><td>⌘Z undoes a delete, color, pin or tick, and ⇧⌘Z redoes it. Right after a delete, an Undo button also shows for a few seconds</td></tr>
+<tr><td>Bring back a deleted note</td><td>Press Recently Deleted at the top of the full-screen view. Deleted notes wait there for 30 days; restore them, or delete them for good</td></tr>
+<tr><td>Keyboard shortcuts</td><td>⌃⌥N makes a note for the app in front, ⌃⌥S shows or hides its notes. Turn them off in Settings</td></tr>
+<tr><td>Hide the tab in an app</td><td>Right-click the tab and choose Hide Tab. Bring it back from Settings</td></tr>
+  <tr><td>Launch at login</td><td>Off by default. Right-click the menu bar icon, choose Settings… and turn on Launch at login</td></tr>
+  <tr><td>Replay the welcome tour</td><td>Right-click the menu bar icon and choose Welcome Tour</td></tr>
+  <tr><td>Quit</td><td>Right-click the menu bar icon and choose Quit Tagalong</td></tr>
 </table>
 
+<h2>iCloud sync</h2>
+<p>Sync is on unless you turn it off, and keeps your notes, folders and Recently Deleted the same on every Mac signed in to the same Apple Account with iCloud. Settings shows whether it is up to date and has a <strong>Sync Now</strong> button. Changes from another Mac arrive when Tagalong opens, when your Mac wakes, when you open a panel or the full-screen view, and when you switch apps — usually within a minute or two. When the same note was changed on two Macs, the later edit wins. To stop syncing, turn off <strong>Sync with iCloud</strong> in Settings; the notes on your Mac stay.</p>
+<h2>Backups, export and import</h2>
+<p>Once a day Tagalong saves a copy of every note, including Recently Deleted, and keeps the last seven. To bring notes back from one, right-click the menu bar icon, choose <strong>Settings…</strong> and pick a day from <strong>Restore</strong>. Restoring adds the notes that are missing and never overwrites a note you have edited since.</p>
+<p><strong>Export…</strong> in Settings saves every note to a file you choose, in plain JSON you can open anywhere. <strong>Import…</strong> adds the notes from such a file the same way a restore does.</p>
 <h2>Pinned notes</h2>
 <p>Pin a note to keep it with you in every app. Pinned notes show up in the "All" view of any app's panel and sort to the top of the full-screen view.</p>
 
@@ -54,14 +76,15 @@
 
 <h3>The tab is on the wrong window</h3>
 <p>Tagalong follows whichever window of the app is in front. Click the window you are working in and the tab moves to it.</p>
+<p>Popovers, sheets, alerts and save dialogs are skipped: the tab stays in the corner of the app's main window while they are open. This needs version 1.1 or later, so update from the App Store if the tab still jumps onto dialogs. A small window that sits mostly on top of a larger window of the same app is treated the same way, so the tab stays on the larger one until you move the small window mostly off it.</p>
 
 <h3>The tab disappears while I move a window</h3>
 <p>That is deliberate. The tab and panel fade out while a window is moving and fade back in as soon as it settles, so they never lag behind the window.</p>
 
 <h2>Where your notes are stored</h2>
-<p>Notes are saved on your Mac only, in Tagalong's own app container:</p>
+<p>Notes are saved on your Mac in Tagalong's own app container, and, with iCloud sync on, in your private iCloud too:</p>
 <pre><code>~/Library/Containers/com.rbchronicles.tagalong/Data/Library/Application Support/Tagalong/notes.json</code></pre>
-<p>Time Machine backs this file up along with the rest of your home folder. Deleting the app does not delete your notes; remove that folder if you want them gone.</p>
+<p>Recently Deleted sits beside it in <code>trash.json</code>, and the daily backups in the <code>Backups</code> folder. Time Machine backs these up along with the rest of your home folder. Deleting the app does not delete your notes; remove that folder if you want them gone, and delete Tagalong's iCloud data from iCloud storage in System Settings.</p>
 
 <h2>Still stuck</h2>
 <p>Open an issue at <a href="https://github.com/RaghavaNaidu46/Tagalong-App/issues">github.com/RaghavaNaidu46/Tagalong-App/issues</a> and describe what you expected and what happened instead. Your macOS version and the app you were using help a lot.</p>

@@ -18,21 +18,25 @@
 </div></header>
 <main class="wrap">
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated 23 November 2026</p>
+<p class="meta">Last updated 19 December 2026</p>
 
 <div class="card quiet">
-  <p style="margin:0"><strong>Tagalong collects nothing.</strong> It makes no network connections, contains no analytics, advertising or tracking code, and has no accounts or servers. Your notes never leave your Mac.</p>
+  <p style="margin:0"><strong>Tagalong collects nothing.</strong> It contains no analytics, advertising or tracking code, and has no accounts or servers of its own. Your notes stay on your Mac and, if you use iCloud sync, in your own private iCloud storage, where the developer cannot see them.</p>
 </div>
 
 <h2>Data we collect</h2>
-<p>None. There is no data collection of any kind — not anonymised, not aggregated, not "for diagnostics". Tagalong has no code that opens a network connection, the App Store edition is sandboxed without network access, and no third-party SDKs are bundled with it.</p>
+<p>None. There is no data collection of any kind — not anonymised, not aggregated, not "for diagnostics". Tagalong opens no network connections of its own, and no third-party SDKs are bundled with it. The only thing that ever leaves your Mac is your own notes, when iCloud sync is on, carried by Apple's iCloud to your own iCloud account (see below).</p>
 <p>In App Store terms, Tagalong's privacy declaration is <strong>Data Not Collected</strong>.</p>
 
+<h2>iCloud sync</h2>
+<p>iCloud sync is on unless you turn it off in Settings. It keeps your notes the same on every Mac signed in to your Apple Account, using Apple's CloudKit and the private database of your own iCloud account. For each note it stores the text, the app it belongs to, its folder, color, pin state, size and position, when it was created and changed, and, for a note in Recently Deleted, when it was deleted. It also stores each app's list of folders. The note text, the app's name and identifier, and folder names are kept in CloudKit's encrypted fields. Two settings travel through iCloud's key-value storage: the apps you hid the tab in, and how the full-screen view is sorted.</p>
+<p>This data is reachable only through your own Apple Account. It is never sent to the developer or anyone else, and Apple holds it under its own iCloud terms. Turning sync off stops it and leaves the notes on your Mac as they are; to remove what is in iCloud as well, delete Tagalong's data from iCloud storage in System Settings.</p>
 <h2>What is stored on your Mac</h2>
-<p>Your notes — their text, color, folder, pin state, the app each belongs to, and when they were created and changed — are saved in a file inside Tagalong's app container on your Mac. A few settings, such as whether Tagalong launches at login, are kept in the standard macOS preferences system. None of it is transmitted anywhere.</p>
+<p>Your notes — their text, color, folder, pin state, the app each belongs to, and when they were created and changed — are saved in a file inside Tagalong's app container on your Mac. Deleted notes wait in Recently Deleted, in a second file there, for 30 days. Once a day Tagalong also saves a backup copy of every note in the same container, keeping the last seven. A few settings, such as whether iCloud sync is on and whether you have finished the welcome tour, are kept in the standard macOS preferences system. If you turn on launch at login, macOS records that in its own Login Items list. Export writes your notes only to a file you choose, and Import reads only a file you choose.</p>
 
 <h2>What Tagalong looks at</h2>
-<p>To place its tab next to the app you are using, Tagalong reads the name and bundle identifier of the frontmost app and the position and size of that app's windows. It also notices mouse clicks so it can tell when you switch to a different window. That is all it uses them for, the information is never stored or sent anywhere, and Tagalong never reads window titles or contents, records your screen, or records keystrokes.</p>
+<p>To place its tab in the corner of the window you are using, Tagalong reads the name and bundle identifier of the frontmost app and the position and size of that app's windows. It also notices mouse clicks so it can tell when you switch to a different window. That is all it uses them for, the information is never stored or sent anywhere, and Tagalong never reads window titles or contents, records your screen, or records keystrokes.</p>
+<p>When you drop text, a link or a file on the tab, Tagalong saves what you dropped as a new note: the text, the link's address, or the file's location on your Mac — never the file's contents.</p>
 
 <h2>Sharing and selling</h2>
 <p>There is nothing to share. No data is sold, rented, or disclosed to third parties, advertisers or data brokers, because none is gathered in the first place.</p>
@@ -41,7 +45,7 @@
 <p>Tagalong is suitable for all ages and collects no information from anyone, including children under 13.</p>
 
 <h2>Your rights</h2>
-<p>Rights to access, correct, export or delete personal data do not arise here, as no personal data is held. Your notes are yours: delete them in the app, or remove Tagalong's container folder described on the <a href="support.html">support page</a>.</p>
+<p>Rights to access, correct, export or delete personal data do not arise here, as no personal data is held. Your notes are yours: export them from Settings, delete them in the app and empty Recently Deleted, turn off iCloud sync and delete Tagalong's iCloud data in System Settings, or remove Tagalong's container folder described on the <a href="support.html">support page</a>.</p>
 
 <h2>Changes</h2>
 <p>If a future version ever collects anything, this page will be updated before that version ships, and the change will be described in the release notes. The current version collects nothing.</p>
